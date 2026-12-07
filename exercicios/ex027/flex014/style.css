@@ -1,0 +1,158 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+body {
+    height: 100%;
+
+    font: bold 15px Arial;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 255, 0.595), lightblue);
+    background-repeat: no-repeat;
+
+}
+
+header {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: rgb(7, 23, 106);
+    padding: 5px;
+
+}
+
+header>h1 {
+    flex: none;
+    align-self: center;
+
+    font-size: 1.5em;
+    color: rgb(205, 205, 255);
+}
+
+header>menu {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-end;
+}
+
+header>menu>a {
+    margin: 5px;
+    padding: 5px;
+    text-align: center;
+    text-decoration: none;
+
+    background-color: rgb(3, 10, 46);
+    border-radius: 5px;
+}
+
+header>menu>a:hover {
+    background-color: lightblue;
+    color: rgb(5, 16, 72);
+}
+
+
+
+
+
+main {
+    display: flex;
+    flex-flow: column wrap;
+
+    width: 95vw;
+
+
+    margin: auto;
+    margin-bottom: 30px;
+    padding: 10px;
+    margin-top: 15px;
+    text-align: center;
+
+    background-color: rgba(185, 226, 252, 0.559);
+    border-radius: 5px;
+    box-shadow: 4px 4px 5px rgba(0, 0, 0, 0.178);
+
+}
+
+h1 {
+    color: rgb(5, 16, 72);
+}
+
+h2 {
+    margin: 5px 10px;
+    text-align: justify;
+    color: rgb(4, 36, 197);
+}
+
+p {
+
+    margin-top: 2px;
+    padding: 2px;
+    text-align: start;
+
+    color: rgba(255, 255, 255, 0.701);
+}
+
+
+
+
+
+.media > img{
+    width: 430px;
+    flex-basis: 500px;
+   
+}
+
+section.flex-content{
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+
+article.text-media {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    width: 95%;
+
+}
+
+.text-media > .text{
+    flex: 0 1 350px;
+}
+
+
+
+
+
+article.media-text{
+    display: flex;
+    flex-flow: row wrap-reverse;
+    
+    justify-content: space-between;
+    
+}
+
+.media-text > .text{
+    flex: 0 1 400px;
+}
+
+
+
+
+
+
+
+footer {
+    background-color: rgb(7, 23, 106);
+    color: rgb(205, 205, 255);
+    text-align: center;
+    padding: 10px;
+
+}
+

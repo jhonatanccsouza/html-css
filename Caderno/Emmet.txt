@@ -1,0 +1,66 @@
+GUIA RÁPIDO DE REGRAS EMMET (HTML)
+
+1. HIERARQUIA (POSICIONAMENTO)
+--------------------------------------------------
+Regra: Filho (>)
+Exemplo: div>ul>li
+Resultado: <div><ul><li></li></ul></div>
+
+Regra: Irmão (+)
+Exemplo: h1+p
+Resultado: <h1></h1><p></p>
+
+Regra: Subir um nível (^)
+Exemplo: div>p^span
+Resultado: <div><p></p></div><span></span>
+
+2. ATRIBUTOS E IDENTIFICADORES
+--------------------------------------------------
+Regra: ID (#)
+Exemplo: div#main
+Resultado: <div id="main"></div>
+
+Regra: Classe (.)
+Exemplo: p.destaque
+Resultado: <p class="destaque"></p>
+
+Regra: Atributos Customizados ([])
+Exemplo: a[href="google.com"]
+Resultado: <a href="google.com"></a>
+
+Regra: Texto Interno ({})
+Exemplo: button{Enviar}
+Resultado: <button>Enviar</button>
+
+3. MULTIPLICAÇÃO E NUMERAÇÃO
+--------------------------------------------------
+Regra: Multiplicador (*)
+Exemplo: li*3
+Resultado: <li></li><li></li><li></li>
+
+Regra: Contador ($)
+Exemplo: item$*3
+Resultado: item1, item2, item3
+
+Regra: Inverter Contagem ($@-)
+Exemplo: item$@-*3
+Resultado: item3, item2, item1
+
+Regra: Início Específico ($@N)
+Exemplo: item$@5*2
+Resultado: item5, item6
+
+4. AGRUPAMENTO
+--------------------------------------------------
+Regra: Parênteses (())
+Exemplo: (header>nav)+footer
+Resultado: <header><nav></nav></header><footer></footer>
+
+5. ATALHOS ÚTEIS
+--------------------------------------------------
+!           -> Estrutura básica HTML5
+link:css    -> <link rel="stylesheet" href="style.css">
+script:src  -> <script src=""></script>
+img:s       -> <img src="" alt="">
+input:t     -> <input type="text">
+--------------------------------------------------
