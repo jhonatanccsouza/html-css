@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRID LAYOUT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <button class="btn-showContainer" onclick="showContainer(1)">MOSTRAR CONTÊINER 1</button>
+        <button class="btn-showContainer" onclick="showContainer(2) ">MOSTRAR CONTÊINER 2</button>
+    </header>
+
+    <div class="container" id="container1" style="display: none;">
+        <div class="item" id="caixa1">
+            <p class="itemText">CAIXA 1</p>
+        </div>
+        <button onclick="alert('Função desativada!')" id="btn-newItem">Adicionar novo item</button>
+        <div class="item" id="caixa2">
+            <p class="itemText">CAIXA 2</p>
+        </div>
+        <div class="item" id="caixa3">
+            <p class="itemText">CAIXA 3</p>
+        </div>
+        <div class="item" id="caixa4">
+            <p class="itemText">CAIXA 4</p>
+        </div>
+        <div class="item" id="caixa5">
+            <p class="itemText">CAIXA 5</p>
+        </div>
+
+    </div>
+
+    <div class="container" id="container2">
+        <div class="item" id="item1">
+            <p class="itemText">CAIXA TESTE</p>
+        </div>
+    </div>
+
+    <footer>JHONATAN CORREIA CUNHA DE SOUZA</footer>
+
+    <script>
+        function showContainer(container){
+            let container1 = document.getElementById('container1')
+            let container2 = document.getElementById('container2')
+
+            if(container == 1){
+                container1.style.display = "grid"
+            } else {
+                container1.style.display = "none"
+            }
+
+            if(container == 2){
+                container2.style.display = "grid"
+            } else { 
+                container2.style.display = "none"
+            }
+        }
+    </script>
+</body>
+
+</html>
